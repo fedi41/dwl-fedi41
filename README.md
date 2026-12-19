@@ -1,3 +1,5 @@
+this is a fork of dwl, with some changes
+
 # dwl - dwm for Wayland
 
 Join us on our [Discord server]  

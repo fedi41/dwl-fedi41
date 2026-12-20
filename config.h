@@ -33,9 +33,9 @@ static int log_level = WLR_ERROR;
 /* Autostart */
 static const char *const autostart[] = {
 	"swaybg",    "-i", "Pictures/Wallpapers/223-custom.jpg",     NULL,
-    "slstatus",  "-s", "| dwlb -status-stdin all",               NULL,
+    "sh", "-c", "slstatus -s | dwlb -status-stdin all",          NULL,
     "dunst",                                                     NULL,
-    "dunstify",  "hi",                                           NULL,
+    //"dunstify",  "hi",                                           NULL,
     "otd-daemon",                                                NULL,
 	NULL /* terminate */
 };

@@ -21,7 +21,7 @@ static const float focuscolor[]            = COLOR(0xdfdfe0ff);
 static const float urgentcolor[]           = COLOR(0xff0000ff);
 static const float fullscreen_bg[]         = {0.0f, 0.0f, 0.0f, 1.0f}; /* You can also use glsl colors */
 /* Pen active area: value 0.0 => 1.0         { x,    y,    width, height } */
-static const double tablet_area[4] 		   = { 0.4,  0.4,  0.4,   0.4 };
+static const double tablet_area[4] 		   = { 0.0,  0.0,  1.0,   1.0 };
 
 /* tagging - TAGCOUNT must be no greater than 31 */
 #define TAGCOUNT (9)

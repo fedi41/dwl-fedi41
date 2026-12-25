@@ -136,6 +136,7 @@ static const enum libinput_config_tap_button_map button_map = LIBINPUT_CONFIG_TA
 
 /* commands */
 static const char *termcmd[] = { "ghostty", NULL };
+static const char *audioswitch[] = { "audio-switch", NULL };
 static const char *menucmd[] = { "wmenu-run", NULL };
 static const char *browser[] = { "zen-browser", NULL };
 static const char *volumeup[]      = { "amixer", "set", "Master", "5%+",    NULL };
@@ -148,6 +149,7 @@ static const Key keys[] = {
 	{ MODKEY,                    XKB_KEY_d,           spawn,            {.v = menucmd} },
 	{ MODKEY,                    XKB_KEY_space,       spawn,            {.v = termcmd} },
 	{ MODKEY,                    XKB_KEY_b,           spawn,            {.v = browser} },
+	{ MODKEY,                    XKB_KEY_a,           spawn,            {.v = audioswitch} },
 	{ MODKEY,                    XKB_KEY_j,           focusstack,       {.i = +1} },
 	{ MODKEY,                    XKB_KEY_k,           focusstack,       {.i = -1} },
 	{ MODKEY,                    XKB_KEY_i,           incnmaster,       {.i = +1} },
